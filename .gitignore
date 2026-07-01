@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+config.json
+sessions/
+logs/
+*.log
+.DS_Store
+package-lock.json
+.idea/
+.vscode/

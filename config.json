@@ -1,0 +1,20 @@
+{
+  "prefix": "!",
+  "aiEnabled": true,
+  "statusAlertsEnabled": true,
+  "viewOnceDecryption": true,
+  "antibanThrottle": 2000,
+  "sessionName": "kish_session",
+  "maxMessagesPerMinute": 20,
+  "logLevel": "info",
+  "features": {
+    "statusViewer": true,
+    "statusAlerts": true,
+    "aiChat": true
+  },
+  "antiban": {
+    "enabled": true,
+    "randomizeDelay": true,
+    "rateLimitPerContact": 10
+  }
+}
